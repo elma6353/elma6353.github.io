@@ -16,7 +16,7 @@ const validNumbers = {
     nine: "9"
 };
 
-// Letter buttons
+// Key Board
 document.querySelectorAll(".key").forEach(button => {
 
     button.addEventListener("click", () => {
@@ -25,13 +25,10 @@ document.querySelectorAll(".key").forEach(button => {
 
         display.textContent = typedText;
 
-        // Random color every click
-        button.style.backgroundColor =
-            `hsl(${Math.random()*360}, 80%, 70%)`;
     });
 });
 
-// Space bar only works after complete number words
+// Space bar 
 document.getElementById("spaceBtn").addEventListener("click", () => {
 
     const words = typedText.trim().split(" ");
@@ -43,21 +40,21 @@ document.getElementById("spaceBtn").addEventListener("click", () => {
         display.textContent = typedText;
     }
     else {
-        alert("SPACE NOT AVAILABLE YET");
+        alert("SPACE NOT AVAILABLE");
     }
 });
 
-// Worst backspace ever
+// Back 
 document.getElementById("backBtn").addEventListener("click", () => {
 
     typedText = "";
     display.textContent = "";
     result.textContent = "";
 
-    alert("Entire entry erased.");
+    alert("Enter Your Phone Number Again.");
 });
 
-// Enter button
+// Enter
 document.getElementById("enterBtn").addEventListener("click", () => {
 
     const words = typedText.trim().split(" ");
@@ -71,7 +68,7 @@ document.getElementById("enterBtn").addEventListener("click", () => {
         }
         else{
             alert(
-                `"${word}" is not a recognized number word.
+                `"${word}" is not recognized.
                  Start over.`
             );
 
@@ -84,7 +81,7 @@ document.getElementById("enterBtn").addEventListener("click", () => {
 
     if(phoneNumber.length !== 10){
         alert(
-          "Phone number must contain exactly 10 spelled-out numbers."
+          "Phone number must contain exactly 10 numbers."
         );
         return;
     }
