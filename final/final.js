@@ -51,7 +51,7 @@ document.getElementById("backBtn").addEventListener("click", () => {
     display.textContent = "";
     result.textContent = "";
 
-    alert("Enter Your Phone Number Again.");
+    alert("Enter our phone number again");
 });
 
 // Enter
@@ -68,8 +68,7 @@ document.getElementById("enterBtn").addEventListener("click", () => {
         }
         else{
             alert(
-                `"${word}" is not recognized.
-                 Start over.`
+                `"${word}" is not a number. Start over.`
             );
 
             typedText = "";
@@ -81,7 +80,7 @@ document.getElementById("enterBtn").addEventListener("click", () => {
 
     if(phoneNumber.length !== 10){
         alert(
-          "Phone number must contain exactly 10 numbers."
+          "Phone number must contain exactly 10 numbers"
         );
         return;
     }
